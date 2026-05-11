@@ -1,0 +1,368 @@
+RABBIT Report
+Schema version: 1
+RABBIT version: 0.1.1
+Created at: unix-1778494692
+
+Report
+report:
+  allow_reaper_running: false
+  architecture: unknown
+  cache_dir: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache
+  detail_lines:
+    - Target: /Users/michaelhansen/Library/Application Support/REAPER
+    - Architecture: unknown
+    - Dry run: no
+    - Resource items created: 6
+    - Packages installed or checked: 5
+    - Packages already current: 0
+    - Packages requiring manual attention: 0
+    - OSARA: RABBIT ran the upstream installer unattended, applied the OSARA key map replacement, and updated the RABBIT receipt.
+    - Plan action: Will install
+    - Status: Installed or checked
+    - Installed version: 2026.5.10.2176,e5260839
+    - Planned unattended execution:
+    - Runner: Extract archive and copy OSARA installer assets
+    - Artifact: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/osara/2026.5.10.2176_e5260839/osara_2026.5.10.2176.e5260839.zip
+    - Arguments: /Users/michaelhansen/Library/Application Support/REAPER
+    - Working directory: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/osara/2026.5.10.2176_e5260839
+    - Verify: /Users/michaelhansen/Library/Application Support/REAPER/KeyMaps/OSARA.ReaperKeyMap
+    - Verify: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins
+    - Verify: /Users/michaelhansen/Library/Application Support/REAPER/osara
+    - Verify: /Users/michaelhansen/Library/Application Support/REAPER/reaper-kb.ini
+    - ReaKontrol: Single extension binary handled by RABBIT installer.
+    - Plan action: Will install
+    - Status: Installed or checked
+    - Installed version: 2026.2.16.100
+    - ReaPack: Single extension binary handled by RABBIT installer.
+    - Plan action: Will install
+    - Status: Installed or checked
+    - Installed version: 1.2.6
+    - REAPER: RABBIT ran the upstream installer unattended, verified the expected target paths, and updated the RABBIT receipt.
+    - Plan action: Will install
+    - Status: Installed or checked
+    - Installed version: 7.72
+    - Planned unattended execution:
+    - Runner: Mount disk image and copy contained app bundle
+    - Artifact: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reaper/7.72/reaper772_universal.dmg
+    - Arguments: REAPER.app /Applications
+    - Verify: /Applications/REAPER.app
+    - SWS Extension: Single extension binary handled by RABBIT installer.
+    - Plan action: Will install
+    - Status: Installed or checked
+    - Installed version: 2.14.0.7
+    - Add Toni's REAPER Accessibility ReaPack repository: Created reapack.ini with ReaPack remote REAPER Accessibility (https://github.com/Timtam/reapack/raw/master/index.xml). ReaPack will add its default repositories on the next REAPER launch.
+    - Status: Applied
+  dry_run: false
+  error_message: null
+  osara_keymap_choice: replace-current
+  package_ids:
+    - reaper
+    - osara
+    - sws
+    - reapack
+    - reakontrol
+  platform: mac-os
+  portable: false
+  resource_path: /Users/michaelhansen/Library/Application Support/REAPER
+  setup_report:
+    configuration_steps:
+      - message: Created reapack.ini with ReaPack remote "REAPER Accessibility" (https://github.com/Timtam/reapack/raw/master/index.xml). ReaPack will add its default repositories on the next REAPER launch.
+        message_code:
+          code: reapack-remote-created-file
+          name: REAPER Accessibility
+          url: https://github.com/Timtam/reapack/raw/master/index.xml
+        status: applied
+        step_id: reapack-add-reaper-accessibility-remote
+    dry_run: false
+    package_operation:
+      dry_run: false
+      install_report:
+        actions:
+          - action: installed
+            backup_path: null
+            package_id: sws
+            sha256: 7347a74485c537e74c0ddc53437845bf46a599317475fad21c82cd8a0269d89b
+            size: 6170280
+            source_path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/.tmplxdwbn/reaper_sws-x86_64.dylib
+            target_path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins/reaper_sws-x86_64.dylib
+          - action: installed
+            backup_path: null
+            package_id: reapack
+            sha256: 48b261974e36671384ca902a3b3d5a614178f40b1beb7c138c741410ea5d7d9e
+            size: 2275624
+            source_path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reapack/1.2.6/reaper_reapack-x86_64.dylib
+            target_path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins/reaper_reapack-x86_64.dylib
+          - action: installed
+            backup_path: null
+            package_id: reakontrol
+            sha256: cf2783a12918570bb8306cbb9c371db106a40ad1bb61ba9ed838e61260da88cc
+            size: 1442184
+            source_path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/.tmpCTcTQc/reaper_kontrol.dylib
+            target_path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins/reaper_kontrol.dylib
+        backup_manifest_path: null
+        dry_run: false
+        preflight:
+          checks:
+            - message: /Users/michaelhansen/Library/Application Support/REAPER exists and appears writable.
+              name: resource-path
+              status: pass
+            - message: No running REAPER process was detected.
+              name: reaper-process
+              status: pass
+          passed: true
+        receipt_backup_path: null
+        receipt_written: true
+        resource_path: /Users/michaelhansen/Library/Application Support/REAPER
+      items:
+        - artifact:
+            architecture: universal
+            file_name: osara_2026.5.10.2176.e5260839.zip
+            kind: archive
+            package_id: osara
+            platform: mac-os
+            url: https://github.com/jcsteh/osara/releases/download/snapshots/osara_2026.5.10.2176.e5260839.zip
+            version: 2026.5.10.2176,e5260839
+          backup_manifest_path: null
+          backup_paths:
+            []
+          cached_artifact:
+            descriptor:
+              architecture: universal
+              file_name: osara_2026.5.10.2176.e5260839.zip
+              kind: archive
+              package_id: osara
+              platform: mac-os
+              url: https://github.com/jcsteh/osara/releases/download/snapshots/osara_2026.5.10.2176.e5260839.zip
+              version: 2026.5.10.2176,e5260839
+            path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/osara/2026.5.10.2176_e5260839/osara_2026.5.10.2176.e5260839.zip
+            reused_existing_file: false
+            sha256: 5036e99a3bf4752e2ee971d8f7cfbb5ea5b3799eec38650b82ba46c0c3bdb28b
+            size: 1949334
+          install_action: null
+          manual_instruction: null
+          message: RABBIT ran the upstream installer unattended, applied the OSARA key map replacement, and updated the RABBIT receipt.
+          message_code:
+            code: osara-unattended-installed-keymap-replaced
+          package_id: osara
+          plan_action: install
+          planned_execution:
+            arguments:
+              - /Users/michaelhansen/Library/Application Support/REAPER
+            artifact_location: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/osara/2026.5.10.2176_e5260839/osara_2026.5.10.2176.e5260839.zip
+            freshness_paths:
+              []
+            kind: extract-archive-and-copy-osara-assets
+            program: null
+            requires_elevation: false
+            verification_paths:
+              - /Users/michaelhansen/Library/Application Support/REAPER/KeyMaps/OSARA.ReaperKeyMap
+              - /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins
+              - /Users/michaelhansen/Library/Application Support/REAPER/osara
+              - /Users/michaelhansen/Library/Application Support/REAPER/reaper-kb.ini
+            working_directory: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/osara/2026.5.10.2176_e5260839
+          status: installed-or-checked
+        - artifact:
+            architecture: universal
+            file_name: reaKontrol_mac_2026.2.16.100.7149b67e.zip
+            kind: archive
+            package_id: reakontrol
+            platform: mac-os
+            url: https://github.com/jcsteh/reaKontrol/releases/download/snapshots/reaKontrol_mac_2026.2.16.100.7149b67e.zip
+            version: 2026.2.16.100
+          backup_manifest_path: null
+          backup_paths:
+            []
+          cached_artifact:
+            descriptor:
+              architecture: universal
+              file_name: reaKontrol_mac_2026.2.16.100.7149b67e.zip
+              kind: archive
+              package_id: reakontrol
+              platform: mac-os
+              url: https://github.com/jcsteh/reaKontrol/releases/download/snapshots/reaKontrol_mac_2026.2.16.100.7149b67e.zip
+              version: 2026.2.16.100
+            path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reakontrol/2026.2.16.100/reaKontrol_mac_2026.2.16.100.7149b67e.zip
+            reused_existing_file: true
+            sha256: 04f94bd5d6482e098b972985679f463fb0bda8ef95700350a9a5dc1227c39d2b
+            size: 314925
+          install_action:
+            action: installed
+            backup_path: null
+            package_id: reakontrol
+            sha256: cf2783a12918570bb8306cbb9c371db106a40ad1bb61ba9ed838e61260da88cc
+            size: 1442184
+            source_path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/.tmpCTcTQc/reaper_kontrol.dylib
+            target_path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins/reaper_kontrol.dylib
+          manual_instruction: null
+          message: Single extension binary handled by RABBIT installer.
+          message_code:
+            code: extension-binary-installed
+          package_id: reakontrol
+          plan_action: install
+          planned_execution: null
+          status: installed-or-checked
+        - artifact:
+            architecture: x64
+            file_name: reaper_reapack-x86_64.dylib
+            kind: extension-binary
+            package_id: reapack
+            platform: mac-os
+            url: https://github.com/cfillion/reapack/releases/download/v1.2.6/reaper_reapack-x86_64.dylib
+            version: 1.2.6
+          backup_manifest_path: null
+          backup_paths:
+            []
+          cached_artifact:
+            descriptor:
+              architecture: x64
+              file_name: reaper_reapack-x86_64.dylib
+              kind: extension-binary
+              package_id: reapack
+              platform: mac-os
+              url: https://github.com/cfillion/reapack/releases/download/v1.2.6/reaper_reapack-x86_64.dylib
+              version: 1.2.6
+            path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reapack/1.2.6/reaper_reapack-x86_64.dylib
+            reused_existing_file: true
+            sha256: 48b261974e36671384ca902a3b3d5a614178f40b1beb7c138c741410ea5d7d9e
+            size: 2275624
+          install_action:
+            action: installed
+            backup_path: null
+            package_id: reapack
+            sha256: 48b261974e36671384ca902a3b3d5a614178f40b1beb7c138c741410ea5d7d9e
+            size: 2275624
+            source_path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reapack/1.2.6/reaper_reapack-x86_64.dylib
+            target_path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins/reaper_reapack-x86_64.dylib
+          manual_instruction: null
+          message: Single extension binary handled by RABBIT installer.
+          message_code:
+            code: extension-binary-installed
+          package_id: reapack
+          plan_action: install
+          planned_execution: null
+          status: installed-or-checked
+        - artifact:
+            architecture: universal
+            file_name: reaper772_universal.dmg
+            kind: disk-image
+            package_id: reaper
+            platform: mac-os
+            url: https://www.reaper.fm/files/7.x/reaper772_universal.dmg
+            version: 7.72
+          backup_manifest_path: null
+          backup_paths:
+            []
+          cached_artifact:
+            descriptor:
+              architecture: universal
+              file_name: reaper772_universal.dmg
+              kind: disk-image
+              package_id: reaper
+              platform: mac-os
+              url: https://www.reaper.fm/files/7.x/reaper772_universal.dmg
+              version: 7.72
+            path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reaper/7.72/reaper772_universal.dmg
+            reused_existing_file: true
+            sha256: 6ed872c050cecd6b7c9e62ac79c7d1ce545c8455687c8c1b0e047dcd402ec713
+            size: 29691122
+          install_action: null
+          manual_instruction: null
+          message: RABBIT ran the upstream installer unattended, verified the expected target paths, and updated the RABBIT receipt.
+          message_code:
+            code: unattended-installed
+          package_id: reaper
+          plan_action: install
+          planned_execution:
+            arguments:
+              - REAPER.app
+              - /Applications
+            artifact_location: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/reaper/7.72/reaper772_universal.dmg
+            freshness_paths:
+              []
+            kind: mount-disk-image-and-copy-app-bundle
+            program: null
+            requires_elevation: false
+            verification_paths:
+              - /Applications/REAPER.app
+            working_directory: null
+          status: installed-or-checked
+        - artifact:
+            architecture: x64
+            file_name: sws-2.14.0.7-Darwin-x86_64.dmg
+            kind: disk-image
+            package_id: sws
+            platform: mac-os
+            url: https://sws-extension.org/download/featured/sws-2.14.0.7-Darwin-x86_64.dmg
+            version: 2.14.0.7
+          backup_manifest_path: null
+          backup_paths:
+            []
+          cached_artifact:
+            descriptor:
+              architecture: x64
+              file_name: sws-2.14.0.7-Darwin-x86_64.dmg
+              kind: disk-image
+              package_id: sws
+              platform: mac-os
+              url: https://sws-extension.org/download/featured/sws-2.14.0.7-Darwin-x86_64.dmg
+              version: 2.14.0.7
+            path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/rabbit-cache/sws/2.14.0.7/sws-2.14.0.7-Darwin-x86_64.dmg
+            reused_existing_file: true
+            sha256: ef04a089a39c087a545c1b4e05d4d38b7f3933de22f059d6080a7870dd11c9cb
+            size: 2385337
+          install_action:
+            action: installed
+            backup_path: null
+            package_id: sws
+            sha256: 7347a74485c537e74c0ddc53437845bf46a599317475fad21c82cd8a0269d89b
+            size: 6170280
+            source_path: /var/folders/wj/6d675mnd2hg979khv0hfhs6w0000gn/T/.tmplxdwbn/reaper_sws-x86_64.dylib
+            target_path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins/reaper_sws-x86_64.dylib
+          manual_instruction: null
+          message: Single extension binary handled by RABBIT installer.
+          message_code:
+            code: extension-binary-installed
+          package_id: sws
+          plan_action: install
+          planned_execution: null
+          status: installed-or-checked
+      receipt_backup_manifest_path: null
+      receipt_backup_path: null
+      resource_path: /Users/michaelhansen/Library/Application Support/REAPER
+    resource_init:
+      actions:
+        - action: created
+          kind: directory
+          path: /Users/michaelhansen/Library/Application Support/REAPER
+        - action: created
+          kind: directory
+          path: /Users/michaelhansen/Library/Application Support/REAPER/RABBIT
+        - action: created
+          kind: directory
+          path: /Users/michaelhansen/Library/Application Support/REAPER/RABBIT/logs
+        - action: created
+          kind: directory
+          path: /Users/michaelhansen/Library/Application Support/REAPER/RABBIT/backups
+        - action: created
+          kind: directory
+          path: /Users/michaelhansen/Library/Application Support/REAPER/UserPlugins
+        - action: created
+          kind: directory
+          path: /Users/michaelhansen/Library/Application Support/REAPER/KeyMaps
+      dry_run: false
+      portable: false
+      preflight:
+        checks:
+          - message: /Users/michaelhansen/Library/Application Support/REAPER can be created under /Users/michaelhansen/Library/Application Support.
+            name: resource-path
+            status: pass
+          - message: No running REAPER process was detected.
+            name: reaper-process
+            status: pass
+        passed: true
+      resource_path: /Users/michaelhansen/Library/Application Support/REAPER
+    resource_path: /Users/michaelhansen/Library/Application Support/REAPER
+  stage_unsupported: true
+  status: success
+  status_line: Finished. 5 package item(s) installed or checked; 0 require manual attention.
+  target_app_path: /Applications/REAPER.app
